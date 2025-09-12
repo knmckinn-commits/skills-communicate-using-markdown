@@ -2,5 +2,7 @@
 
 # <h6> or is it... <h6>
 
+![Image of Hat](https://github.com/user-attachments/assets/15c46604-2d8f-4600-a67a-cc06cd1c5f62)
 
 I added a few sentences filled with mystery and oddities.
+
